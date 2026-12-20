@@ -1,0 +1,17 @@
+{
+  "title": "Bluetooth Link Watch",
+  "issues": {
+    "connections": {
+      "title": "Herhaaldelijk mislukte Bluetooth-verbindingen via {address}",
+      "description": "Home Assistant heeft binnen 15 minuten minstens {threshold} mislukte verbindingspogingen via deze adapter geregistreerd zonder een geslaagde verbinding in die periode. De adapter kan nog wel Bluetooth-signalen ontvangen.\n\nControleer het bereik, de Bluetooth-verbindingsmonitor en de logboeken van de host. Als het probleem bij één apparaat optreedt, controleer dan ook dat apparaat. De waarschuwing verdwijnt zodra er via deze adapter weer een verbinding tot stand komt."
+    },
+    "unavailable": {
+      "title": "Bluetooth-adapter {address} is niet beschikbaar",
+      "description": "Home Assistant kan de adapter al vijf minuten niet vinden of geeft aan dat de adapter geen verbindingen kan maken. Controleer de lijst met Bluetooth-adapters en de USB-doorgifte aan de virtuele machine."
+    },
+    "diagnostics": {
+      "title": "Controle van Bluetooth-verbindingen via {address} is uitgevallen",
+      "description": "Bluetooth Link Watch kan de verbindingstellers van de adapter al vijf minuten niet uitlezen. Controleer de logboeken en de compatibiliteit met je versie van Home Assistant. De adapter zelf werkt mogelijk nog wel."
+    }
+  }
+}

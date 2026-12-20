@@ -1,0 +1,17 @@
+{
+  "title": "Bluetooth Link Watch",
+  "issues": {
+    "connections": {
+      "title": "Repeated Bluetooth connection failures on {address}",
+      "description": "Home Assistant recorded at least {threshold} failed connection attempts on this adapter within 15 minutes without observing a successful connection in that interval. Scanning may still work.\n\nCheck device range, the Bluetooth connection monitor and the host logs. If only one device is affected, also check that device. A subsequent successful connection through this adapter clears the warning."
+    },
+    "unavailable": {
+      "title": "Bluetooth adapter {address} is unavailable",
+      "description": "For five minutes the adapter has been missing from Home Assistant's scanners or marked as unable to make connections. Check the Bluetooth adapter list and USB passthrough to the VM."
+    },
+    "diagnostics": {
+      "title": "Cannot monitor Bluetooth connections on {address}",
+      "description": "Bluetooth Link Watch has been unable to read the adapter counters for five minutes. Check the Home Assistant logs and compatibility with your version of Home Assistant. The adapter may still be working."
+    }
+  }
+}

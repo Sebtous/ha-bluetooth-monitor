@@ -1,0 +1,5 @@
+# Add this block once to configuration.yaml. Keep your other settings.
+bluetooth_link_watch:
+  address: "00:E0:4C:49:9A:59"
+  failure_threshold: 6
+  notify: true

@@ -1,0 +1,11 @@
+{
+  "domain": "bluetooth_link_watch",
+  "name": "Bluetooth Link Watch",
+  "version": "1.0.0",
+  "integration_type": "service",
+  "dependencies": ["bluetooth"],
+  "after_dependencies": ["persistent_notification"],
+  "iot_class": "local_polling",
+  "codeowners": [],
+  "requirements": []
+}
